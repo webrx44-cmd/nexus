@@ -1,0 +1,95 @@
+[23-Jun-2025 18:05:13 Asia/Calcutta] PHP Fatal error:  Cannot redeclare App\Console\Commands\MqttSubscribe::handleAlertMessage() in /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php on line 500
+[23-Jun-2025 18:05:19 Asia/Calcutta] PHP Fatal error:  Cannot redeclare App\Console\Commands\MqttSubscribe::handleAlertMessage() in /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php on line 500
+[23-Jun-2025 18:05:19 Asia/Calcutta] PHP Fatal error:  Cannot redeclare App\Console\Commands\MqttSubscribe::handleAlertMessage() in /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php on line 500
+[23-Jun-2025 18:05:22 Asia/Calcutta] PHP Fatal error:  Cannot redeclare App\Console\Commands\MqttSubscribe::handleAlertMessage() in /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php on line 500
+[30-Jul-2025 11:24:00 Asia/Calcutta] PHP Fatal error:  Cannot redeclare App\Console\Commands\MqttSubscribe::handleAlertMessage() in /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php on line 395
+[03-Aug-2025 18:14:06 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(116): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092
+[03-Aug-2025 18:14:14 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(116): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092
+[03-Aug-2025 18:14:14 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(116): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092
+[03-Aug-2025 18:14:15 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(116): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092
+[07-Aug-2025 13:54:40 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(116): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092
+[07-Aug-2025 13:56:15 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(116): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092
+[07-Aug-2025 13:56:40 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(117): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092
+[16-Oct-2025 02:49:49 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(148): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092
+[16-Oct-2025 13:29:18 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(152): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092
+[18-Oct-2025 11:06:33 Asia/Calcutta] PHP Fatal error:  Uncaught PhpMqtt\Client\Exceptions\DataTransferException: [65] Transferring data over socket failed: Sending data over the socket failed. Has it been closed? in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php:1092
+Stack trace:
+#0 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1049): PhpMqtt\Client\MqttClient->writeToSocket()
+#1 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(1036): PhpMqtt\Client\MqttClient->writeToSocketWithAutoReconnect()
+#2 /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php(484): PhpMqtt\Client\MqttClient->sendDisconnect()
+#3 /home/ultraluber/public_html/cls.ultraluber.in/app/Console/Commands/MqttSubscribe.php(152): PhpMqtt\Client\MqttClient->disconnect()
+#4 [internal function]: App\Console\Commands\MqttSubscribe->App\Console\Commands\{closure}()
+#5 {main}
+  thrown in /home/ultraluber/public_html/cls.ultraluber.in/vendor/php-mqtt/client/src/MqttClient.php on line 1092

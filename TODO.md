@@ -1,0 +1,4 @@
+- [x] Add global variables for pagination and search in device_qr_creation.js
+- [x] Add filterTable, getRowText, updatePaginationForFilter, showFilteredPage functions to device_qr_creation.js
+- [x] Update open_model function to use filterTable on searchBar keyup
+- [x] Update entriesPerPage change listener to call updatePagination instead of showPage(1)
